@@ -1,0 +1,8 @@
+{
+  "name": "Remix AEROLEARN — Aircraft Engineering Academy",
+  "description": "Comprehensive Aircraft Maintenance \u0026 Powerplant Engineering Learning Management System with interactive 3D engines, problem-solving lab, quizzes, engine inspection simulator, weakness analysis, and AI study assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

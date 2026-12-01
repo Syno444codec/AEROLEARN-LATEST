@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B192C" />
+      <stop offset="100%" stop-color="#132B4C" />
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="158" fill="none" stroke="#38BDF8" stroke-width="18" stroke-opacity="0.35" />
+  <circle cx="256" cy="256" r="126" fill="none" stroke="#38BDF8" stroke-width="12" />
+  <!-- Turbine fan blades -->
+  <g fill="#E2E8F0" opacity="0.92">
+    <path d="M256 146 L276 218 L256 232 L236 218 Z" />
+    <path d="M366 256 L294 276 L280 256 L294 236 Z" />
+    <path d="M256 366 L236 294 L256 280 L276 294 Z" />
+    <path d="M146 256 L218 236 L232 256 L218 276 Z" />
+    <path d="M334 178 L292 238 L270 232 L284 206 Z" />
+    <path d="M334 334 L274 292 L280 270 L306 284 Z" />
+    <path d="M178 334 L220 274 L242 280 L228 306 Z" />
+    <path d="M178 178 L238 220 L232 242 L206 228 Z" />
+  </g>
+  <!-- Swept aerospace delta chevron -->
+  <path d="M256 172 L338 320 L256 286 L174 320 Z" fill="url(#wing)" stroke="#0B192C" stroke-width="10" stroke-linejoin="round" />
+  <!-- Amber engine spinner hub -->
+  <circle cx="256" cy="264" r="24" fill="#F59E0B" stroke="#0B192C" stroke-width="6" />
+</svg>
